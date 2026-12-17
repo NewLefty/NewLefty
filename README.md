@@ -8,7 +8,7 @@ Most of these are portfolio builds on test accounts or public data, and one runs
 
 | Project | What it does |
 |---|---|
-| [roofing-cash-flow-system](https://github.com/NewLefty/roofing-cash-flow-system) | Finds money stuck between Jobber and QuickBooks for a made-up roofing company, and lets the owner act on it from Slack |
+| [roofing-cash-flow-system](https://github.com/NewLefty/roofing-cash-flow-system) | Finds money stuck between Jobber and QuickBooks for a made-up roofing company, and lets the owner act on it from Slack. [Sample report](https://clickconvrt.com/monday-report) |
 | [ai-lead-qualifier](https://github.com/NewLefty/ai-lead-qualifier) | Scores and routes new leads into HubSpot with AI, then reports qualified leads and won deals to Google, Meta and GA4 in test mode |
 | [site-chat-assistant](https://github.com/NewLefty/site-chat-assistant) | The customer chat assistant running on my own site, with source links, safety checks and a 52-question test set |
 | [tracking-audit-agent](https://github.com/NewLefty/tracking-audit-agent) | Lets Claude audit a website's ad and analytics tracking from one page load |
