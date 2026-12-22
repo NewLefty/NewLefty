@@ -23,8 +23,11 @@ Most of these are portfolio builds on test accounts or public data, and one runs
 - [highlevel-jobber-sync](https://github.com/NewLefty/highlevel-jobber-sync): two-way sync between a CRM and field service software, carrying ad click data through to the finished job.
 - [medical-license-lookup](https://github.com/NewLefty/medical-license-lookup): looks up doctors' licenses from public state data through one dashboard.
 
+**Ad and analytics tracking**
+- [shopify-purchase-tracking](https://github.com/NewLefty/shopify-purchase-tracking): fixes double-counted GA4 purchases on a Shopify test store and sends each purchase to Meta from both the browser and n8n, matched by order ID.
+
 **Content and reporting**
 - [content-performance-report](https://github.com/NewLefty/content-performance-report): a weekly report on streaming titles where code checks every number the AI writes.
 - [seo-content-pipeline](https://github.com/NewLefty/seo-content-pipeline): researches, drafts and audits location pages, with a person approving each step.
 
-**Tools I use:** n8n, Claude and Claude Code, MCP servers, HubSpot, HighLevel, Jobber, QuickBooks, Slack, Airtable, Supabase, Netlify, Trigger.dev, Google Tag Manager, GA4, Google Ads, Meta Conversions API.
+**Tools I use:** n8n, Claude and Claude Code, MCP servers, Shopify, HubSpot, HighLevel, Jobber, QuickBooks, Slack, Airtable, Supabase, Netlify, Trigger.dev, Google Tag Manager, GA4, Google Ads, Meta Conversions API.
