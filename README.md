@@ -2,15 +2,15 @@
 
 I build marketing automation and AI systems: n8n workflows, CRM and API integrations, ad and analytics tracking (Google Tag Manager, GA4, Google Ads, Meta), and AI agents and assistants built with Claude.
 
-Most of these are portfolio builds on test accounts or public data, and one runs on my own live website. Each README says what was tested, when, and what is real or simulated.
+Most of these are portfolio builds on developer accounts or public data, and one runs on my own live website. Each README says what was tested, when, and what is real or simulated.
 
 ### Start here
 
 | Project | What it does |
 |---|---|
 | [roofing-cash-flow-system](https://github.com/NewLefty/roofing-cash-flow-system) | Finds money stuck between Jobber and QuickBooks for a made-up roofing company, and lets the owner act on it from Slack. [Sample report](https://clickconvrt.com/monday-report) |
-| [ai-lead-qualifier](https://github.com/NewLefty/ai-lead-qualifier) | Scores and routes new leads into HubSpot with AI, then reports qualified leads and won deals to Google, Meta and GA4 in test mode |
-| [site-chat-assistant](https://github.com/NewLefty/site-chat-assistant) | The customer chat assistant running on my own site, with source links, safety checks and a 52-question test set |
+| [ai-lead-qualifier](https://github.com/NewLefty/ai-lead-qualifier) | Scores and routes new leads into HubSpot with AI, then reports qualified leads and won deals to Google, Meta and GA4 |
+| [site-chat-assistant](https://github.com/NewLefty/site-chat-assistant) | The customer chat assistant running on my own site, with source links, safety checks and a 52-question evaluation set |
 | [tracking-audit-agent](https://github.com/NewLefty/tracking-audit-agent) | Lets Claude audit a website's ad and analytics tracking from one page load |
 
 ### More builds, by skill
@@ -24,7 +24,7 @@ Most of these are portfolio builds on test accounts or public data, and one runs
 - [medical-license-lookup](https://github.com/NewLefty/medical-license-lookup): looks up doctors' licenses from public state data through one dashboard.
 
 **Ad and analytics tracking**
-- [shopify-purchase-tracking](https://github.com/NewLefty/shopify-purchase-tracking): fixes double-counted GA4 purchases on a Shopify test store and sends each purchase to Meta from both the browser and n8n, matched by order ID.
+- [shopify-purchase-tracking](https://github.com/NewLefty/shopify-purchase-tracking): fixes double-counted GA4 purchases on my own Shopify store and sends each purchase to Meta from both the browser and n8n, matched by order ID.
 
 **Content and reporting**
 - [content-performance-report](https://github.com/NewLefty/content-performance-report): a weekly report on streaming titles where code checks every number the AI writes.
